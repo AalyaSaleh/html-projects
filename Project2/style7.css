@@ -1,0 +1,98 @@
+   *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body{
+    font-family: sans-serif;
+    background-color: black;
+    color: aliceblue;
+ }
+ .navbar{
+    padding: 0 30px;
+    height: 70px;
+    width: 100%;
+    background-color: black;
+    color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 30px;
+ }
+ nav{
+    display: flex;
+    gap: 20px;
+ }
+ nav a{
+    color: aliceblue;
+    text-decoration: none;
+ }
+ .right-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+ }
+ .right-menu span{
+    font-size: 30px;
+ }
+ .language-btn{
+    padding: 10px 15px;
+    background-color: aliceblue;
+    color: #222;
+    border-radius: 7px;
+
+ }
+ .join-btn{
+    padding: 12px 25px;
+    border-radius: 7px;
+    background-color: aliceblue;
+    color: #222;
+ }
+ .hero{
+   padding: 20px 40px ;
+   background-color: #222;
+   min-height: 500px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+ }
+ .hero-content{
+   width: 42%;
+   margin-top: 80px;
+ }
+ .hero-content h1{
+   font-size: 70px;
+   font-weight: bold;
+   margin-bottom: 40px;
+ }
+ .hero-content p{
+   font-size: 30px;
+   line-height: 1.4;
+   margin-bottom: 50px;
+ } 
+ .signin-btn{
+    padding: 22px 45px;
+    border-radius: 8px;
+    background-color: aliceblue;
+    color: #222;
+    font-size: 22px;
+    font-weight: bold;
+ }
+ .language-box{
+   width: 55%;
+   min-height: 400px;
+   padding: 35px;
+   background-color: #111d2b;
+   border: 2px solid black;
+   border-radius: 16px;
+   display: grid;
+   grid-template-columns: repeat(4,1fr);
+   gap: 35px;
+   justify-items: center;
+   margin-top: 20px;
+}
+.language-box div{
+   font-size: 15px;
+   color: aliceblue;
+}

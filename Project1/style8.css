@@ -1,0 +1,197 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+ }
+ body{
+    width: 100%;
+    background-color: black;
+    color: aliceblue;
+ }
+ .navbar{
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+ }
+ h1{
+    padding-top: 10px;
+    color: red;
+    font-style: normal;
+    font-weight: bold;
+ }
+select{
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+ }
+ button{
+    background-color: red;
+    color: aliceblue;
+    border-radius: 8px;
+    width: 70px;
+    
+  
+ }
+ .hero{
+    text-align: center;
+    padding: 150px 20px;
+    height: 600px;
+    color: aliceblue;
+    background: linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,0.7)),url(./images\ \(17\).jpg);
+    
+ }
+ .hero h1{
+   font-size: 60px;
+   margin-bottom: 20px;
+   font-weight: bold;
+   color: aliceblue;
+ }
+ .hero h6{
+   font-size: 25px;
+ }
+ .hero p{
+   font-weight: lighter;
+   margin-top: 30px;
+ }
+ .hero input{
+   padding: 15px;
+   width: 300px;
+   border-radius: 5px;
+   border: 2px solid white;
+   background-color: transparent;
+   color: white;
+ }
+ .hero button{
+   padding: 10px;
+   width: 100px;
+   border-radius: 5px;
+   border: none;
+ }
+ .trending{
+   padding: 50px;
+   background-color: black;
+ }  
+ .cards{
+   display: flex;
+   gap: 25px;
+   flex-wrap: nowrap;
+ }
+ .movie img{
+   width: 220px;
+   height: 320px;
+   object-fit: cover;
+   border-radius: 10px;
+
+ }
+ .reasons{
+  width: 100%;
+  margin: 50px auto;
+ }
+ .reasons h2{
+  font-size: 20px;
+  font-weight: bold;
+ }
+ .reason-container{
+  display: flex;
+  gap: 20px;
+
+ }
+ .reason-card{
+  width: 30%;
+  height: 200px;
+  padding: 15px;
+  border-radius: 8px;
+  min-height: 150px;
+  background: linear-gradient(135deg,#17134b,#280d30);
+
+ }
+ .faq{
+  width: 100%;
+  padding: 0 40px;
+  margin-top: 50px;
+ }
+ .faq h2{
+  font-weight: bold;
+  padding: 15px;
+ }
+ .faq-box{
+  width: 100%;
+  height: 60px;
+  padding: 0 20px;
+  border: 2px solid black;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #2d2d2d;
+ }
+ .eamil-section{
+  width: 100%;
+  padding: 0 50px;
+  text-align: center;
+  margin-top: 80px;
+  
+ }
+ .email-section p{
+  width: 100%;
+  font-size: 15px;
+  text-align: center;
+  margin-top: 20px;
+ }
+ .email-box{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+ }
+ .email-box input{
+  width: 400px;
+  height: 50px;
+  border-radius: 8px;
+  font-size: 15px;
+  padding: 0px 15px;
+  background-color: transparent;
+  border: 1px solid #777;
+ }
+ .email-box button{
+  width: 120px;
+  height: 45px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  border-radius: 5px;
+  border: none;
+ }
+ .footer{
+  width: 100%;
+  padding: 50px;
+  color: #777;
+ }
+ .footer-links{
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+ }
+ .footer-links > div{
+  width: 25%;
+ }
+ .footer-links a{
+  display: block;
+  color: #777;
+  font-size: 14px;
+  
+ }
+ .language{
+  margin-top: 20px;
+  padding: 9px 16px;
+  background-color: #111;
+  color: aliceblue;
+  border: 1px solid #777;
+  border-radius: 5px;
+ }
+ .netflix-india{
+  margin-top: 25px;
+  font-size: 15px;
+ }
